@@ -7,24 +7,24 @@ Components are organized as follows:
      * NavBar
      * main component
 The following routes, defined in `App`, will render components in the `main component`.
-* /
-  * Splash
+* `/`
+  * `Splash`
 * `/login`
   * `SessionForm`
 * `/signup`
   * `SessionForm`
 * `user/:id`
-  * UserShow
-* `user/:id/friends
-  * FriendsShow
+  * `UserShow`
+* `user/:id/friends`
+  * `FriendsShow`
 * `user/:id/payments/:paymentId`
-  * PaymentShow
+  * `PaymentShow`
 * `user/:id/payments/`
-  * PaymentIndex
+  * `PaymentIndex`
 * `user/:id/payments/new`
-  * PaymentForm
+  * `PaymentForm`
 * `user/:id/payments/:paymentId/edit`
-  * PaymentForm
+  * `PaymentForm`
 
 
 
