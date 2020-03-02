@@ -1,11 +1,16 @@
+* homepage
  root to: 'static_pages#home'
 
+* creating, showing a user
  namespace :api, defaults: {format: :json} do
   resources :users, only: [:create, :show]
  end
 
+* logging in, logging out user
  resource :session, only: [:create, :destroy]
 
+* creating, showing, unfriending a friend, as well as showing a complete friends list in friends page
  resources :friendships, only: [:create, :index, :show, :destroy]
 
+* issuing, updating, destroying a payment, as well as showing all payment history in payments home page
  resource :payments, only: [:create, :index, :update, :destroy]
