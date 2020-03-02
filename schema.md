@@ -50,6 +50,7 @@
 |---|---|---|
 | like_id  | integer  | null:false  | 
 | user_id  | integer | null: false  |
+| payment_id  | integer | null: false  |
 
 #
 
@@ -60,5 +61,6 @@
 | comment_id  | integer  | null:false  | 
 | comment | string | null: false  |
 | user_id  | integer | null: false  |
+| payment_id  | integer | null: false  |
 | created_at | datetime  | null: false  |
 | updated_at | datetime  | null: false  |
