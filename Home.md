@@ -1,3 +1,3 @@
 Welcome to the VenmoClone wiki!
 
-* [MVP List]:[MVP List]
+* [MVP List](https://github.com/dawinderS/VenmoClone/wiki/MVP-List)
