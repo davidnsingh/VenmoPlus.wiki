@@ -51,7 +51,7 @@ Sample State
         1: {
           comment_id: 1,
           comment: "Can't believe how much we ate!",
-          user_id: 2,
+          user_id: 1,
           payment_id: 1
         }
       },
@@ -63,7 +63,12 @@ Sample State
           payment_id: 1
         }
       }
-     },
+
+     friends: {
+      1: { user_id: 3 },
+      2: { user_id: 4 }
+     }
+    },
 
      ui: {
       loading: true / false
