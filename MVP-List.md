@@ -22,8 +22,12 @@ Uome, a Venmo clone, is a quick payment application that allows you to make or r
 * also display what the user is owed & from whom
 * have detailed info -> amount paid, date, reason, etc
 
-### 6. Comments/Likes (2 days)
-* logged in users can like/comment on an transaction
-* other users can see these likes/comments
+### 6. Comments (2 days)
+* logged in users can comment on an transaction
+* other users can see these comments
 
 ### 7. ProductionREADME (0.5 days)
+
+### Bonus: Likes (1-2 days)
+* logged in user can like a transaction
+* other users can see the likes
