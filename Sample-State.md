@@ -2,13 +2,29 @@ Sample State
 ```js
     {
      entities: {
-      currentUser: {
+      users: {
         1: {
           id: 1,
             username: "bob",
               email: 'bob@gmail.com,        
+        },
+        2: {
+          id: 2,
+            username: "bill",
+              email: 'bill@gmail.com,        
+        },
+        3: {
+          id: 3,
+            username: "carl",
+              email: 'carl@gmail.com,        
+        },
+        4: {
+          id: 4,
+            username: "dave",
+              email: 'dave@gmail.com,        
         }
       },
+      currentUser: { id: 1 },
 
       displayBoard: {
         paymentsPending: 3,
