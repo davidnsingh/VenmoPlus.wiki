@@ -1,4 +1,4 @@
-Welcome to the VenmoClone wiki!
+Welcome to the Uome, Venmo clone, wiki!
 
 [Venmo Home](Home)
 * [MVP List](MVP-List)
