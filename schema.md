@@ -25,6 +25,7 @@
 | updated_at | datetime  | null: false  |
 * joins table connecting user and their friends
 * index on `user_id` and `friend_id`
+* user/friend combo will be unique
 #
 
 ## `Payment`
@@ -37,4 +38,27 @@
 | author_id  | integer | null: false  |
 | recipient_id  | integer | null: false  |
 | paid  | boolean  | default: false  | 
+| created_at | datetime  | null: false  |
+| updated_at | datetime  | null: false  |
 * index on `author_id` and `recipient_id`
+
+#
+
+## `Likes`
+
+| column name  | data type  | details |
+|---|---|---|
+| like_id  | integer  | null:false  | 
+| user_id  | integer | null: false  |
+
+#
+
+## `Comments`
+
+| column name  | data type  | details |
+|---|---|---|
+| comment_id  | integer  | null:false  | 
+| comment | string | null: false  |
+| user_id  | integer | null: false  |
+| created_at | datetime  | null: false  |
+| updated_at | datetime  | null: false  |
