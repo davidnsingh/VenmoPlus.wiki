@@ -22,3 +22,5 @@
 * `POST /api/users/:id/friends` - search new friends
 * `GET /api/users/:id/friends/:id` - shows your transactional history with friend
 * `DELETE /api/users/:id/friends/:id` - delete friend
+
+* get rid of superflous routes?
