@@ -1,7 +1,5 @@
  
-`<Route path='/' component={App} />`
-
-`<Route path='/home' component={Homepage} />`
+`<Route path='/' component={Homepage} />`
 
 `<Route path='/login' component={SessionForm} />`
 
