@@ -12,9 +12,9 @@
 
 ### `payment`
 * `GET /api/payments/:id` - displays payment summary
-* `POST /api/payments - see all payments, create a new payment
+* `POST /api/payments` - see all payments, create a new payment
 * `PATCH /api/payments/:id` - make payment
-* `DELETE /api/payments/:id - complete payment/cancel it
+* `DELETE /api/payments/:id`- complete payment/cancel it
 
 ### `friends`
 * `POST /api/users/:id/friends` - displays all friends, search new friends
