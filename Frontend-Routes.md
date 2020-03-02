@@ -3,9 +3,9 @@
 Components are organized as follows:
 * `Root`
   * `App`
-     * AccountSummary
-     * NavBar
-     * main component
+     * `AccountSummary`
+     * `NavBar`
+     * `main component`
 The following routes, defined in `App`, will render components in the `main component`.
 * `/`
   * `Splash`
