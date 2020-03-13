@@ -1,6 +1,6 @@
-Welcome to the Uome, Venmo clone, wiki!
+Welcome to the Venmo+, Venmo clone, wiki!
 
-[Uome Home](Home)
+[Venmo+ Home](Home)
 * [Heroku Link](https://venmo-clone.herokuapp.com/#/)
 * [MVP List](MVP-List)
 * [Schema](schema)
