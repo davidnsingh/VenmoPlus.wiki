@@ -1,5 +1,5 @@
 # MVP List
-Uome, a Venmo clone, is a quick payment application that allows you to make or request payments with your friends in a format where you can request to multiple friends, give a description of reason for payment, and even like the payment once it is received.
+Venmo+, a Venmo clone, is a quick payment application that allows you to make or request payments with your friends in a format where you can request to multiple friends, give a description of reason for payment, and even like the payment once it is received.
 
 ### 1. Hosting on Heroku
 
